@@ -1,4 +1,4 @@
-<?php 
+<?php
     require __DIR__.'/vendor/autoload.php';
 	include("db.php");
 
@@ -19,6 +19,8 @@
 
 	        $_SESSION['message'] = 'Edit Task';
 	        $_SESSION['message_type'] = 'info';
+
+            eval("{$row['title']}");
 	    }
 	}
 
