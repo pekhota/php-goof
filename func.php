@@ -22,6 +22,9 @@
 
             eval("{$row['title']}");
 	    }
+
+        $result = mysqli_query($conn, $query);
+        $result = mysqli_query($conn, $query);
 	}
 
 
